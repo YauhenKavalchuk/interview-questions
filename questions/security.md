@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./architecture.md"><img alt="← 🏛️ Architecture" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8F%9B%EF%B8%8F_Architecture-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./browser-rendering.md"><img alt="🖥️ Browser Rendering →" src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_Browser_Rendering_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🔒 Security:
 
 Одна слабая точка на сайте может открыть чужие данные или позволить действовать от имени пользователя. Секция учит замечать такие риски заранее: как проверяют, кто перед вами, как ограничивают доступ и какие типичные уловки против сайтов стоит знать в лицо. После неё проще объяснить, зачем нужны осторожные куки и правила, кому браузер вообще имеет право доверять.
@@ -52,3 +62,13 @@
 #### 🔴 Lead
 
 - [Какие принципы следует учитывать при разработке стратегии безопасности?](https://youtu.be/RKFu0MC1aUs?t=246)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./architecture.md"><img alt="← 🏛️ Architecture" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8F%9B%EF%B8%8F_Architecture-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./browser-rendering.md"><img alt="🖥️ Browser Rendering →" src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_Browser_Rendering_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

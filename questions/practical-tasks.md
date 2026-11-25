@@ -1,4 +1,13 @@
-### 💡 Практические задачи:
+<!-- nav:start -->
+<p>
+  <a href="./soft-skills.md"><img alt="← 🤝 Soft Skills" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A4%9D_Soft_Skills-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
+### 💡 Practical Tasks:
 
 На собеседовании часто просят написать небольшую функцию прямо на месте. Секция тренирует спокойно разложить простое условие на шаги: работа со строками, списками и числами. Такие задачи хорошо показывают, насколько уверенно вы чувствуете базовый JavaScript.
 
@@ -16,3 +25,12 @@
 - [Функция форматирования цифр в телефонный номер?](https://youtu.be/nvktMVFM0_M?t=742)
 - [Функция поиска гласных букв в строке?](https://youtu.be/7TvS0iKR3_c?t=807)
 - [Функция трансформации букв в заглавный регистр?](https://youtu.be/yvOXvZ8aEFo?t=744)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./soft-skills.md"><img alt="← 🤝 Soft Skills" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A4%9D_Soft_Skills-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

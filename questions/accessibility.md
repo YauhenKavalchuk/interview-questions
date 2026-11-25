@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./es.md"><img alt="← 📜 ECMAScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%9C_ECMAScript-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./performance.md"><img alt="🚀 Performance →" src="https://img.shields.io/badge/%F0%9F%9A%80_Performance_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### ♿ Accessibility:
 
 Сайтом пользуются с клавиатуры, на маленьком экране и с программой, которая читает страницу вслух. Секция показывает, как сделать интерфейс понятным в таких условиях: заметные заголовки, понятный порядок перехода по элементам и подсказки для скринридера. Так страница остаётся удобной для самых разных людей.
@@ -36,3 +46,13 @@
 - [Разница между `aria-hidden` и `display: none` с точки зрения доступности?](https://youtu.be/9o_PsbrnOyI?t=466)
 - [Как правильно делать доступные модальные окна?](https://youtu.be/zvUhdDSaZxs?t=409)
 - [Что такое live regions в ARIA (Accessible Rich Internet Applications)?](https://youtu.be/zvUhdDSaZxs?t=480)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./es.md"><img alt="← 📜 ECMAScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%9C_ECMAScript-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./performance.md"><img alt="🚀 Performance →" src="https://img.shields.io/badge/%F0%9F%9A%80_Performance_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

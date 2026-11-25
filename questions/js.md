@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./css.md"><img alt="← 🎨 CSS" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8E%A8_CSS-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./browser-js.md"><img alt="🧭 JS in Browser →" src="https://img.shields.io/badge/%F0%9F%A7%AD_JS_in_Browser_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### ⚙️ JavaScript:
 
 JavaScript оживляет страницу: обрабатывает клики, проверяет формы и готовит данные. Почти любая странная ошибка в интерфейсе упирается в значения, функции или устройство объектов. Секция собирает этот фундамент, чтобы код читался спокойно и было понятно, почему он сработал именно так.
@@ -107,3 +117,13 @@ JavaScript оживляет страницу: обрабатывает клик�
 - [Что такое `WeakRef`?](https://youtu.be/jOQEynkKgKA?t=635)
 - [Как работает `FinalizationRegistry`?](https://youtu.be/jOQEynkKgKA?t=690)
 - [Что такое `Atomics` и `SharedArrayBuffer`?](https://youtu.be/jOQEynkKgKA?t=759)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./css.md"><img alt="← 🎨 CSS" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8E%A8_CSS-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./browser-js.md"><img alt="🧭 JS in Browser →" src="https://img.shields.io/badge/%F0%9F%A7%AD_JS_in_Browser_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

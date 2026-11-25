@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./browser-rendering.md"><img alt="← 🖥️ Browser Rendering" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%96%A5%EF%B8%8F_Browser_Rendering-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./html.md"><img alt="📑 HTML →" src="https://img.shields.io/badge/%F0%9F%93%91_HTML_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🧩 OOP & FP:
 
 Один и тот же результат можно написать так, что код легко читать, и так, что каждое новое требование его ломает. Секция про способы думать о программе: объекты и функции, принципы аккуратного кода и готовые приёмы, к которым возвращаются, когда задача уже встречалась. Так проще и решить задачу, и объяснить, почему решение выбрано именно такое.
@@ -49,3 +59,13 @@
 - [Что такое принцип "Tell, Don't Ask"?](https://youtu.be/x3ZAkbEd2SA?t=650)
 - [Что такое trampolining в контексте рекурсии?](https://youtu.be/LEo0dFN87sY?t=772)
 - [Что такое lens в функциональном программировании?](https://youtu.be/LEo0dFN87sY?t=849)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./browser-rendering.md"><img alt="← 🖥️ Browser Rendering" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%96%A5%EF%B8%8F_Browser_Rendering-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./html.md"><img alt="📑 HTML →" src="https://img.shields.io/badge/%F0%9F%93%91_HTML_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

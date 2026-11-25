@@ -1,4 +1,14 @@
-### 📦 State management:
+<!-- nav:start -->
+<p>
+  <a href="./angular.md"><img alt="← 🅰️ Angular" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%85%B0%EF%B8%8F_Angular-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./node-js.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
+### 📦 State Management:
 
 Когда одни и те же данные нужны сразу многим частям интерфейса, хранить их в первом попавшемся компоненте быстро становится неудобно. Секция про инструменты, которые держат такое общее состояние в одном понятном месте. В центре Redux: как данные туда попадают, как меняются и чем похожие библиотеки отличаются по ощущению в работе.
 
@@ -24,3 +34,13 @@
 #### 🟠 Senior
 
 - [Что такое MobX и как работает принцип observable/reaction?](https://youtu.be/zqTSZCbgUI4?t=859)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./angular.md"><img alt="← 🅰️ Angular" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%85%B0%EF%B8%8F_Angular-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./node-js.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

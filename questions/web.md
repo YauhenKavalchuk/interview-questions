@@ -1,3 +1,12 @@
+<!-- nav:start -->
+<p>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./architecture.md"><img alt="🏛️ Architecture →" src="https://img.shields.io/badge/%F0%9F%8F%9B%EF%B8%8F_Architecture_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🌐 Web Technologies:
 
 Каждый раз, когда вы открываете сайт, браузер и сервер успевают о многом договориться: что запросить, куда отправить данные и в каком виде показать страницу. Если этот разговор понятен, проще разобраться, почему сайт открывается медленно, куда девается отправленная форма и почему один и тот же адрес ведёт себя по-разному. Секция как раз про такие основы: запросы, адреса, сохранённые в браузере данные и способы, которыми страница добирается до экрана.
@@ -71,3 +80,12 @@
 - [Что такое QUIC-протокол?](https://youtu.be/zqTSZCbgUI4?t=216)
 - [Что такое `Cache-Control` заголовок и его директивы?](https://youtu.be/L0fhVDXVQQM?t=440)
 - [Как работают SSE (Server-Sent Events) на практике?](https://youtu.be/L0fhVDXVQQM?t=512)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./architecture.md"><img alt="🏛️ Architecture →" src="https://img.shields.io/badge/%F0%9F%8F%9B%EF%B8%8F_Architecture_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

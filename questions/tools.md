@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./testing.md"><img alt="← 🪲 Testing" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%AA%B2_Testing-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./soft-skills.md"><img alt="🤝 Soft Skills →" src="https://img.shields.io/badge/%F0%9F%A4%9D_Soft_Skills_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🛠️ Tools:
 
 Современный сайт перед запуском собирают, проверяют и складывают в историю изменений. Секция про инструменты, которые делают эту работу каждый день: сборка проекта, подготовка кода для браузера, единый стиль и Git. Когда они понятны, чужой проект и его настройки пугают гораздо меньше.
@@ -28,3 +38,13 @@
 #### 🟠 Senior
 
 - [Что такое Module Federation?](https://youtu.be/V0RxOrWWOdE?t=805)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./testing.md"><img alt="← 🪲 Testing" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%AA%B2_Testing-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./soft-skills.md"><img alt="🤝 Soft Skills →" src="https://img.shields.io/badge/%F0%9F%A4%9D_Soft_Skills_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./web.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./security.md"><img alt="🔒 Security →" src="https://img.shields.io/badge/%F0%9F%94%92_Security_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🏛️ Architecture:
 
 От того, как устроено приложение, зависит, можно ли спокойно менять его через год и работать над ним нескольким людям сразу. Секция помогает увидеть программу целиком: как делят код на части, кто за что отвечает и как данные ходят между экраном и логикой. Это пригодится, когда проект перестаёт помещаться «в одну папку» и его нужно собирать из понятных кусков.
@@ -37,3 +47,13 @@
 #### 🔴 Lead
 
 - [Какие паттерны разработки вы бы рекомендовали для улучшения масштабируемости веб-приложений?](https://youtu.be/NxPUaFAIyL0?t=645)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./web.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./security.md"><img alt="🔒 Security →" src="https://img.shields.io/badge/%F0%9F%94%92_Security_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

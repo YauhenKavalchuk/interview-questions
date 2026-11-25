@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./vue-js.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./state-management.md"><img alt="📦 State Management →" src="https://img.shields.io/badge/%F0%9F%93%A6_State_Management_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🅰️ Angular:
 
 Angular задаёт каркас всего приложения: экраны, формы, переходы и общие сервисы живут по одним правилам. Секция объясняет, из каких частей состоит такой проект, как экран получает данные и как фреймворк понимает, что пора обновить то, что видит человек. Это пригодится, если предстоит работать в крупном приложении со множеством сценариев.
@@ -67,3 +77,13 @@ Angular задаёт каркас всего приложения: экраны,
 - [Преимущества использования сервис-воркеров в Angular приложении?](https://youtu.be/DgevxmyzymQ?t=669)
 - [Что такое платформа в Angular?](https://youtu.be/DgevxmyzymQ?t=757)
 - [Лучшие практики безопасности в Angular?](https://youtu.be/N1wPX5Z4HKE?t=709)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./vue-js.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./state-management.md"><img alt="📦 State Management →" src="https://img.shields.io/badge/%F0%9F%93%A6_State_Management_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

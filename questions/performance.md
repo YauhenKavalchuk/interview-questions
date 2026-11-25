@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./accessibility.md"><img alt="← ♿ Accessibility" src="https://img.shields.io/badge/%E2%86%90_%E2%99%BF_Accessibility-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./ts.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🚀 Performance:
 
 Если страница долго думает до первого нормального экрана, человек просто закрывает вкладку. Секция про то, что чаще всего тормозит загрузку: тяжёлые скрипты, картинки, шрифты и лишний вес файлов. Заодно становится понятно, какими ощущениями и цифрами измеряют скорость и как подсказать браузеру, что загрузить в первую очередь.
@@ -27,3 +37,13 @@
 - [Что такое TTI (Time to Interactive)? Как его измерить и улучшить?](https://youtu.be/V39eEU9Pwv0?t=578)
 - [Что такое Back/Forward Cache (bfcache)?](https://youtu.be/O5VEqIcc2X8?t=213)
 - [Как работает `PerformanceObserver` и какие типы записей он поддерживает?](https://youtu.be/O5VEqIcc2X8?t=274)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./accessibility.md"><img alt="← ♿ Accessibility" src="https://img.shields.io/badge/%E2%86%90_%E2%99%BF_Accessibility-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./ts.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

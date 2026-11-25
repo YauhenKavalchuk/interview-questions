@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./html.md"><img alt="← 📑 HTML" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%91_HTML-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./js.md"><img alt="⚙️ JavaScript →" src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_JavaScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🎨 CSS:
 
 Стили превращают голую разметку в страницу, которая нормально смотрится и на телефоне, и на широком экране. В секции разбирается, почему одно правило перекрывает другое, как выстроить элементы в ряд или сетку и как добавить движение, не запутав файл стилей. Эти знания пригождаются каждый раз, когда в макете всё ровно, а в браузере поехало.
@@ -84,3 +94,13 @@
 - [Как работает CSS Houdini?](https://youtu.be/V0RxOrWWOdE?t=128)
 - [Что такое CSS Anchor Positioning?](https://youtu.be/V0RxOrWWOdE?t=208)
 - [Как работает view transitions API?](https://youtu.be/V0RxOrWWOdE?t=266)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./html.md"><img alt="← 📑 HTML" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%91_HTML-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./js.md"><img alt="⚙️ JavaScript →" src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_JavaScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

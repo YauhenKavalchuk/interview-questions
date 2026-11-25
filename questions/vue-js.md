@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./react.md"><img alt="← ⚛️ React" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%9B%EF%B8%8F_React-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./angular.md"><img alt="🅰️ Angular →" src="https://img.shields.io/badge/%F0%9F%85%B0%EF%B8%8F_Angular_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### ✳️ Vue.js:
 
 Vue держит разметку, логику и стили одного куска интерфейса рядом и сам обновляет экран, когда меняются данные. Секция показывает, как собирать такие куски, переходить между страницами и делиться общими данными внутри приложения. Заодно становится понятно, за счёт чего Vue вообще замечает, что что-то изменилось.
@@ -52,3 +62,13 @@ Vue держит разметку, логику и стили одного ку�
 #### 🟠 Senior
 
 - [Что такое `<Suspense />` во Vue 3?](https://youtu.be/Md9j72atmE4?t=620)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./react.md"><img alt="← ⚛️ React" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%9B%EF%B8%8F_React-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./angular.md"><img alt="🅰️ Angular →" src="https://img.shields.io/badge/%F0%9F%85%B0%EF%B8%8F_Angular_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

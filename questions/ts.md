@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./performance.md"><img alt="← 🚀 Performance" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9A%80_Performance-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./react.md"><img alt="⚛️ React →" src="https://img.shields.io/badge/%E2%9A%9B%EF%B8%8F_React_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 💎 TypeScript:
 
 В большом проекте легко забыть, какие данные ждёт функция, и узнать об ошибке уже у пользователя. TypeScript описывает форму этих данных заранее и подсказывает несостыковки прямо в редакторе. Секция объясняет, как такие подсказки устроены и почему с ними код проще читать и безопаснее менять.
@@ -54,3 +64,13 @@
 - [Как работает infer в условных типах?](https://youtu.be/zqTSZCbgUI4?t=531)
 - [Как работает вариантность (Variance) в TypeScript? Что такое ковариантность и контравариантность?](https://youtu.be/zqTSZCbgUI4?t=574)
 - [Что такое номинальные типы (Branded types)? Зачем они нужны?](https://youtu.be/Md9j72atmE4?t=175)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./performance.md"><img alt="← 🚀 Performance" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9A%80_Performance-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./react.md"><img alt="⚛️ React →" src="https://img.shields.io/badge/%E2%9A%9B%EF%B8%8F_React_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

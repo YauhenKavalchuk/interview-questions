@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./async-js.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./accessibility.md"><img alt="♿ Accessibility →" src="https://img.shields.io/badge/%E2%99%BF_Accessibility_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 📜 ECMAScript:
 
 JavaScript регулярно пополняется, и в рабочих проектах уже ждут современный синтаксис. Секция знакомит с обновлениями, которые встречаются в коде каждый день: более короткие функции, удобная работа с данными и способ делить программу на отдельные файлы. После неё чужой свежий код читается гораздо спокойнее.
@@ -56,3 +66,13 @@ JavaScript регулярно пополняется, и в рабочих пр�
 - [Что такое well-known symbols и зачем они нужны?](https://youtu.be/LEo0dFN87sY?t=101)
 - [Что такое Iterator helpers?](https://youtu.be/LEo0dFN87sY?t=277)
 - [Что такое Pattern Matching?](https://youtu.be/LEo0dFN87sY?t=347)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./async-js.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./accessibility.md"><img alt="♿ Accessibility →" src="https://img.shields.io/badge/%E2%99%BF_Accessibility_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

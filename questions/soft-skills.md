@@ -1,4 +1,14 @@
-### 🤝 Soft skills:
+<!-- nav:start -->
+<p>
+  <a href="./tools.md"><img alt="← 🛠️ Tools" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9B%A0%EF%B8%8F_Tools-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./practical-tasks.md"><img alt="💡 Practical Tasks →" src="https://img.shields.io/badge/%F0%9F%92%A1_Practical_Tasks_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
+### 🤝 Soft Skills:
 
 В команде важно и качество кода, и умение встроить свою работу в общий процесс. Секция про путь задачи от идеи до выпуска, просмотр чужого кода, оценку сроков и договорённости вроде «эта задача уже готова». Это язык, на котором люди договариваются, чтобы хорошая программа не тонула в хаосе.
 
@@ -30,3 +40,13 @@
 - [Кто такой стейкхолдер (Stakeholder)? Расскажите о матрице RACI (Responsible, Accountable, Consulted, Informed)?](https://youtu.be/DZjIcc6KdjE?t=767)
 - [Разница между менторингом и коучингом?](https://youtu.be/DZjIcc6KdjE?t=857)
 - [Как приоритизировать эпики и истории (Story)?](https://youtu.be/21-v1wNlTT4?t=840)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./tools.md"><img alt="← 🛠️ Tools" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9B%A0%EF%B8%8F_Tools-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./practical-tasks.md"><img alt="💡 Practical Tasks →" src="https://img.shields.io/badge/%F0%9F%92%A1_Practical_Tasks_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

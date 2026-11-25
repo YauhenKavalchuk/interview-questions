@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./state-management.md"><img alt="← 📦 State Management" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%A6_State_Management-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./testing.md"><img alt="🪲 Testing →" src="https://img.shields.io/badge/%F0%9F%AA%B2_Testing_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🟢 Node.js:
 
 На Node.js тем же JavaScript пишут сервер, скрипты и инструменты вокруг интерфейса. Секция показывает, чем эта среда отличается от кода в браузере: как принимаются запросы, как устроены файлы и части программы и почему одна тяжёлая операция может задержать все остальные. После неё проще читать серверный код и понимать, что можно запускать рядом с сайтом.
@@ -42,3 +52,12 @@
 - [Что такое `process.nextTick()`?](https://youtu.be/L0fhVDXVQQM?t=311)
 - [Worker threads - преимущества? Что происходит при передаче данных в worker thread?](https://youtu.be/V0RxOrWWOdE?t=648)
 
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./state-management.md"><img alt="← 📦 State Management" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%93%A6_State_Management-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./testing.md"><img alt="🪲 Testing →" src="https://img.shields.io/badge/%F0%9F%AA%B2_Testing_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./oop-fp.md"><img alt="← 🧩 OOP & FP" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A7%A9_OOP_%26_FP-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./css.md"><img alt="🎨 CSS →" src="https://img.shields.io/badge/%F0%9F%8E%A8_CSS_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 📑 HTML:
 
 С HTML начинается любая страница: по этой разметке браузер, поисковик и программа чтения с экрана понимают, что перед ними. Секция помогает увидеть смысл элементов и собрать документ, форму, таблицу или картинку так, чтобы каждый кусок делал свою работу. Когда это понятно, вёрстка перестаёт быть набором случайных блоков.
@@ -89,3 +99,12 @@
 - [Что такое DSD (Declarative Shadow DOM)?](https://youtu.be/V0RxOrWWOdE?t=28)
 - [Что такое `blocking="render"` атрибут у скриптов?](https://youtu.be/V0RxOrWWOdE?t=75)
 
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./oop-fp.md"><img alt="← 🧩 OOP & FP" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A7%A9_OOP_%26_FP-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./css.md"><img alt="🎨 CSS →" src="https://img.shields.io/badge/%F0%9F%8E%A8_CSS_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./browser-js.md"><img alt="← 🧭 JS in Browser" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A7%AD_JS_in_Browser-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./es.md"><img alt="📜 ECMAScript →" src="https://img.shields.io/badge/%F0%9F%93%9C_ECMAScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### ⛓️‍💥 Async JS:
 
 Ответ сервера приходит не мгновенно, и страница при этом не должна замирать. Из этого вырастает и плавная подгрузка данных, и знакомая путаница, когда код выполнился «не в том порядке». Секция объясняет, как JavaScript откладывает работу и возвращается к ней позже, и в какой очереди решается, чей черёд следующий.
@@ -19,7 +29,6 @@
 - [Что такое `fetch()`? Как работает функция `fetch()`?](https://youtu.be/PI1X5oFHou8?t=713)
 - [Что такое JSON в JavaScript? Как его можно использовать?](https://youtu.be/PI1X5oFHou8?t=786)
 - [Какие есть состояния у промисов?](https://youtu.be/t36qUdDLaH4?t=345)
-- [Какие есть состояния у промисов?](https://youtu.be/LEo0dFN87sY?t=569)
 
 #### 🟡 Middle
 
@@ -40,3 +49,13 @@
 - [Что такое асинхронный итератор (`AsyncIterator`)?](https://youtu.be/9o_PsbrnOyI?t=591)
 - [Как работает `ReadableStream`?](https://youtu.be/LEo0dFN87sY?t=648)
 - [Что такое scheduler API в браузере?](https://youtu.be/LEo0dFN87sY?t=701)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./browser-js.md"><img alt="← 🧭 JS in Browser" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%A7%AD_JS_in_Browser-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./es.md"><img alt="📜 ECMAScript →" src="https://img.shields.io/badge/%F0%9F%93%9C_ECMAScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

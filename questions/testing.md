@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./node-js.md"><img alt="← 🟢 Node.js" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9F%A2_Node.js-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./tools.md"><img alt="🛠️ Tools →" src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Tools_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### 🪲 Testing:
 
 Хорошая проверка ловит поломку до пользователя и даёт смелость менять код. Секция объясняет, какие проверки бывают, как подменять соседние части программы и как тестировать сам интерфейс, от отдельной кнопки до целого сценария. Так проще выбрать тест, который правда защищает важную часть продукта.
@@ -28,3 +38,13 @@
 
 - [Разница между TDD (Test-Driven Development) и BDD (Behavior-Driven Development)?](https://youtu.be/__neFkxAO9s?t=247)
 - [Что такое Quality Gates?](https://youtu.be/__neFkxAO9s?t=145)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./node-js.md"><img alt="← 🟢 Node.js" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%9F%A2_Node.js-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./tools.md"><img alt="🛠️ Tools →" src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Tools_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->

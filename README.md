@@ -47,12 +47,12 @@ JavaScript-разработчиков (Frontend и Fullstack) с поправк�
 | 🎨 [CSS](./questions/css.md)                             | Flexbox, Grid, анимации, препроцессоры и методологии           |       74 |
 | ⚙️ [JavaScript](./questions/js.md)                       | Типы данных, прототипы, замыкания, методы массивов и строк     |       97 |
 | 🧭 [JS in Browser](./questions/browser-js.md)            | DOM, события, BOM и Shadow DOM                                 |       38 |
-| ⛓️‍💥 [Async JS](./questions/async-js.md)                   | Event loop, промисы, async/await, AJAX, fetch и таймеры        |       30 |
+| ⛓️‍💥 [Async JS](./questions/async-js.md)                   | Event loop, промисы, async/await, AJAX, fetch и таймеры        |       29 |
 | 📜 [ECMAScript](./questions/es.md)                       | let/const, классы, модули, коллекции и новые операторы         |       46 |
 | ♿ [Accessibility](./questions/accessibility.md)         | WCAG, ARIA, скринридеры, фокус и клавиатура                    |       26 |
 | 🚀 [Performance](./questions/performance.md)             | Core Web Vitals, загрузка страницы, изображения и шрифты       |       17 |
 | 💎 [TypeScript](./questions/ts.md)                       | Типы, интерфейсы, generics, декораторы, утилитарные типы       |       44 |
-| ⚛️ [React](./questions/react.md)                         | Хуки, жизненный цикл, Virtual DOM, Fiber, контекст, SSR        |       81 |
+| ⚛️ [React](./questions/react.md)                         | Хуки, жизненный цикл, Virtual DOM, Fiber, контекст, SSR        |       80 |
 | ✳️ [Vue.js](./questions/vue-js.md)                       | Директивы, реактивность, Vue Router, Vuex, Composition API     |       42 |
 | 🅰️ [Angular](./questions/angular.md)                     | Компоненты, DI, RxJS, роутинг, формы, Change Detection         |       57 |
 | 📦 [State Management](./questions/state-management.md)   | Redux, Redux Toolkit, MobX, Zustand и Pinia                    |       14 |
@@ -61,7 +61,7 @@ JavaScript-разработчиков (Frontend и Fullstack) с поправк�
 | 🛠️ [Tools](./questions/tools.md)                         | Webpack, Babel, tree shaking, stylelint и Git                  |       18 |
 | 🤝 [Soft Skills](./questions/soft-skills.md)             | Agile, SDLC, CI/CD, код-ревью, технический долг, GitFlow       |       20 |
 | 💡 [Practical Tasks](./questions/practical-tasks.md)     | Небольшие практические задачи на строки, массивы и числа       |       12 |
-| **Всего**                                                |                                                                |  **913** |
+| **Всего**                                                |                                                                |  **911** |
 
 ---
 

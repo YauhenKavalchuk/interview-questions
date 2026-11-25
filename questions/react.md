@@ -1,3 +1,13 @@
+<!-- nav:start -->
+<p>
+  <a href="./ts.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./vue-js.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
+
+---
+
 ### ⚛️ React:
 
 React собирает интерфейс из небольших кусков, которые можно использовать снова на разных экранах. Секция помогает понять, как устроен такой кусок, где живут его данные и почему при изменении на экране обновляется именно то, что поменялось. Это один из самых частых способов делать интерфейсы, поэтому эти вопросы постоянно встречаются и в работе, и на собеседованиях.
@@ -83,7 +93,6 @@ React собирает интерфейс из небольших кусков, 
 - [Как изменилась мемоизация в React 19?](https://youtu.be/Ezrd2uOq-44?t=674)
 - [Как работает алгоритм Fiber?](https://youtu.be/t36qUdDLaH4?t=634)
 - [Как работает `useTransition()`?](https://youtu.be/21-v1wNlTT4?t=28)
-- [Что такое `use()` хук в React 19?](https://youtu.be/21-v1wNlTT4?t=95)
 - [Что такое серверные компоненты в React?](https://youtu.be/21-v1wNlTT4?t=147)
 - [Что такое Concurrent Mode в React?](https://youtu.be/21-v1wNlTT4?t=210)
 - [Как работает optimistic updates с `useOptimistic()`?](https://youtu.be/21-v1wNlTT4?t=276)
@@ -91,3 +100,13 @@ React собирает интерфейс из небольших кусков, 
 - [Что такое Tearing в контексте React?](https://youtu.be/Md9j72atmE4?t=372)
 - [Что такое `use()` хук в React 19?](https://youtu.be/Md9j72atmE4?t=442)
 - [Как работают Server Actions в React?](https://youtu.be/Md9j72atmE4?t=497)
+
+---
+
+<!-- nav:start -->
+<p>
+  <a href="./ts.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
+  <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
+  <a href="./vue-js.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+</p>
+<!-- nav:end -->
