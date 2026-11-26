@@ -1,6 +1,6 @@
 <!-- nav:start -->
 <p>
-  <a href="./web.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
+  <a href="./web-technologies.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./security.md"><img alt="🔒 Security →" src="https://img.shields.io/badge/%F0%9F%94%92_Security_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
@@ -54,7 +54,7 @@
 
 <!-- nav:start -->
 <p>
-  <a href="./web.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
+  <a href="./web-technologies.md"><img alt="← 🌐 Web Technologies" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%8C%90_Web_Technologies-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./security.md"><img alt="🔒 Security →" src="https://img.shields.io/badge/%F0%9F%94%92_Security_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>

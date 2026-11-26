@@ -1,8 +1,8 @@
 <!-- nav:start -->
 <p>
-  <a href="./ts.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
+  <a href="./typescript.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./vue-js.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./vue.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->
 
@@ -107,8 +107,8 @@ React собирает интерфейс из небольших кусков, 
 
 <!-- nav:start -->
 <p>
-  <a href="./ts.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
+  <a href="./typescript.md"><img alt="← 💎 TypeScript" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%92%8E_TypeScript-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./vue-js.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./vue.md"><img alt="✳️ Vue.js →" src="https://img.shields.io/badge/%E2%9C%B3%EF%B8%8F_Vue.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->

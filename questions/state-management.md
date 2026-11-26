@@ -2,7 +2,7 @@
 <p>
   <a href="./angular.md"><img alt="← 🅰️ Angular" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%85%B0%EF%B8%8F_Angular-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./node-js.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./node.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->
 
@@ -43,6 +43,6 @@
 <p>
   <a href="./angular.md"><img alt="← 🅰️ Angular" src="https://img.shields.io/badge/%E2%86%90_%F0%9F%85%B0%EF%B8%8F_Angular-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./node-js.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./node.md"><img alt="🟢 Node.js →" src="https://img.shields.io/badge/%F0%9F%9F%A2_Node.js_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->

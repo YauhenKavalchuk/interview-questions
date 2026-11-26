@@ -1,6 +1,6 @@
 <!-- nav:start -->
 <p>
-  <a href="./async-js.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
+  <a href="./js-async.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./accessibility.md"><img alt="♿ Accessibility →" src="https://img.shields.io/badge/%E2%99%BF_Accessibility_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
@@ -73,7 +73,7 @@ JavaScript регулярно пополняется, и в рабочих пр�
 
 <!-- nav:start -->
 <p>
-  <a href="./async-js.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
+  <a href="./js-async.md"><img alt="← ⛓️‍💥 Async JS" src="https://img.shields.io/badge/%E2%86%90_%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./accessibility.md"><img alt="♿ Accessibility →" src="https://img.shields.io/badge/%E2%99%BF_Accessibility_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>

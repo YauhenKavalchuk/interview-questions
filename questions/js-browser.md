@@ -1,8 +1,8 @@
 <!-- nav:start -->
 <p>
-  <a href="./js.md"><img alt="← ⚙️ JavaScript" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%99%EF%B8%8F_JavaScript-0969DA?style=for-the-badge" /></a>
+  <a href="./js-core.md"><img alt="← ⚙️ JavaScript" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%99%EF%B8%8F_JavaScript-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./async-js.md"><img alt="⛓️‍💥 Async JS →" src="https://img.shields.io/badge/%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./js-async.md"><img alt="⛓️‍💥 Async JS →" src="https://img.shields.io/badge/%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->
 
@@ -65,8 +65,8 @@
 
 <!-- nav:start -->
 <p>
-  <a href="./js.md"><img alt="← ⚙️ JavaScript" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%99%EF%B8%8F_JavaScript-0969DA?style=for-the-badge" /></a>
+  <a href="./js-core.md"><img alt="← ⚙️ JavaScript" src="https://img.shields.io/badge/%E2%86%90_%E2%9A%99%EF%B8%8F_JavaScript-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./async-js.md"><img alt="⛓️‍💥 Async JS →" src="https://img.shields.io/badge/%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./js-async.md"><img alt="⛓️‍💥 Async JS →" src="https://img.shields.io/badge/%E2%9B%93%EF%B8%8F%E2%80%8D%F0%9F%92%A5_Async_JS_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->

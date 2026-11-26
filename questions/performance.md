@@ -2,7 +2,7 @@
 <p>
   <a href="./accessibility.md"><img alt="← ♿ Accessibility" src="https://img.shields.io/badge/%E2%86%90_%E2%99%BF_Accessibility-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./ts.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./typescript.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->
 
@@ -46,6 +46,6 @@
 <p>
   <a href="./accessibility.md"><img alt="← ♿ Accessibility" src="https://img.shields.io/badge/%E2%86%90_%E2%99%BF_Accessibility-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
-  <a href="./ts.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
+  <a href="./typescript.md"><img alt="💎 TypeScript →" src="https://img.shields.io/badge/%F0%9F%92%8E_TypeScript_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
 <!-- nav:end -->

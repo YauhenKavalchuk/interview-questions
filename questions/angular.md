@@ -1,6 +1,6 @@
 <!-- nav:start -->
 <p>
-  <a href="./vue-js.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
+  <a href="./vue.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./state-management.md"><img alt="📦 State Management →" src="https://img.shields.io/badge/%F0%9F%93%A6_State_Management_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
@@ -84,7 +84,7 @@ Angular задаёт каркас всего приложения: экраны,
 
 <!-- nav:start -->
 <p>
-  <a href="./vue-js.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
+  <a href="./vue.md"><img alt="← ✳️ Vue.js" src="https://img.shields.io/badge/%E2%86%90_%E2%9C%B3%EF%B8%8F_Vue.js-0969DA?style=for-the-badge" /></a>
   <a href="../README.md"><img alt="Все темы" src="https://img.shields.io/badge/%F0%9F%93%9A_%D0%92%D1%81%D0%B5_%D1%82%D0%B5%D0%BC%D1%8B-24292F?style=for-the-badge" /></a>
   <a href="./state-management.md"><img alt="📦 State Management →" src="https://img.shields.io/badge/%F0%9F%93%A6_State_Management_%E2%86%92-0969DA?style=for-the-badge" /></a>
 </p>
